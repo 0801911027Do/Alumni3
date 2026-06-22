@@ -1,0 +1,19 @@
+{
+  "name": "alumni-tracking-system",
+  "version": "1.0.0",
+  "description": "ระบบติดตามศิษย์เก่า (Alumni Tracking System)",
+  "main": "alumni.html",
+  "scripts": {
+    "start": "echo 'Static site - no build needed'",
+    "build": "npx terser alumni.js -o alumni.js -c -m",
+    "minify": "npx terser alumni.js -o alumni.js -c -m --comments false"
+  },
+  "keywords": [
+    "alumni",
+    "tracking",
+    "system"
+  ],
+  "author": "",
+  "license": "MIT",
+  "private": true
+}
